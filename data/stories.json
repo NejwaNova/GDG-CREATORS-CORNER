@@ -1,0 +1,224 @@
+[
+  {
+    "id": "seed-week-01",
+    "slug": "dawit-tadesse-insa-summer-camp-to-engineer",
+    "weekNumber": 1,
+    "theme": "things-i-wish-i-knew",
+    "topic": "From Summer Camp Curiosity to Shipping Production Systems at INSA",
+    "excerpt": "Joining INSA through its summer camp, overcoming imposter syndrome as an AASTU student, and practical rules for winning campus hackathons.",
+    "guestName": "Dawit Tadesse",
+    "guestRole": "Software Engineer at INSA & Tech Telegram Creator",
+    "telegramHandle": "@dawit_builds",
+    "profileImage": "",
+    "socials": {
+      "telegram": "https://t.me/dawit_builds",
+      "github": "https://github.com",
+      "linkedin": "",
+      "website": ""
+    },
+    "intro": "Dawit started out sharing concise debugging notes and backend diagrams on Telegram while studying at AASTU. After joining INSA through its summer camp program, he stayed on as a software engineer. In our debut Community Voices issue, he shares what he wishes he knew in his first year—plus how his teams approach hackathons.",
+    "qa": [
+      {
+        "id": "q1",
+        "question": "What is the one thing you wish you knew before attending your first tech camp or internship?",
+        "answer": "You do not need to know the entire stack before showing up. When I joined the INSA summer camp, I worried that everyone else already understood production security and distributed systems. In reality, mentors look for people who ask sharp questions, document what broke, and show up reliably every morning. Curiosity beats memorized syntax every single time."
+      },
+      {
+        "id": "q2",
+        "question": "How did the INSA summer camp transition into working there full-time as a software engineer?",
+        "answer": "Treat every camp project like someone will maintain it next semester. Instead of stopping once the demo worked, I wrote clean READMEs, added basic tests, and volunteered to help teammates debug integration issues. By the end of the summer, the engineering team already trusted how I worked under deadlines."
+      },
+      {
+        "id": "q3",
+        "question": "Practical question: What actually wins a 48-hour hackathon?",
+        "answer": "Three things: scope ruthlessly, build one end-to-end flow that genuinely works live, and rehearse the 3-minute pitch twice before judging. Most teams lose in the last four hours trying to bolt on a fourth feature instead of polishing the core problem they promised to solve."
+      }
+    ],
+    "takeaways": [
+      "Show up with curiosity and clear notes—do not wait until you feel \"ready\".",
+      "Write documentation and clean handoffs even on short summer camp projects.",
+      "In hackathons, one working live flow + crisp problem framing beats 10 half-built screens."
+    ],
+    "publishedAt": "2026-10-05",
+    "status": "draft",
+    "createdAt": "2026-10-05T09:00:00.000Z",
+    "updatedAt": "2026-12-04T22:31:33.526Z"
+  },
+  {
+    "id": "seed-week-02",
+    "slug": "selamawit-bekele-learning-in-public",
+    "weekNumber": 2,
+    "theme": "lessons-from-the-community",
+    "topic": "How Peer Code Reviews & Telegram Channels Accelerated My Growth",
+    "excerpt": "Why sharing half-baked notes on Telegram invited better mentors, sharper feedback, and lasting friendships across AASTU.",
+    "guestName": "Selamawit Bekele",
+    "guestRole": "Frontend Developer & Design Systems Writer",
+    "telegramHandle": "@selam_pixels",
+    "profileImage": "",
+    "socials": {
+      "telegram": "https://t.me/selam_pixels",
+      "github": "",
+      "linkedin": "https://linkedin.com",
+      "website": ""
+    },
+    "intro": "Selamawit runs one of the most helpful UI/frontend Telegram channels among AASTU students. She credits nearly every leap in her engineering skill to learning alongside peers rather than grinding silently alone.",
+    "qa": [
+      {
+        "id": "q1",
+        "question": "What is the biggest lesson you learned from the developer community around you?",
+        "answer": "Sharing what you just learned today is never \"too basic.\" The post I almost deleted because I thought everyone already knew CSS Grid became my most-forwarded thread—and sparked three senior devs to DM me accessibility resources I still use at work."
+      },
+      {
+        "id": "q2",
+        "question": "How do you handle asking for help in community groups without getting stuck in tutorial loops?",
+        "answer": "Bring your minimal reproduction and what you already tried. When you write a clear question in a group chat, you respect people’s time and usually get an architectural insight, not just a copy-paste snippet."
+      }
+    ],
+    "takeaways": [
+      "Teach one step behind where you are—beginners often explain things clearest to other beginners.",
+      "Ask structured questions with context, expected output, and what you tested."
+    ],
+    "publishedAt": "2026-10-12",
+    "status": "draft",
+    "createdAt": "2026-10-12T09:00:00.000Z",
+    "updatedAt": "2026-12-04T22:31:19.302Z"
+  },
+  {
+    "id": "seed-week-03",
+    "slug": "yonas-hailu-avoiding-semester-burnout",
+    "weekNumber": 3,
+    "theme": "beyond-the-screen",
+    "topic": "Protecting Deep Focus, Sleep, and Sanity During Exam & Project Crunch",
+    "excerpt": "Why stepping away from the keyboard, keeping non-tech hobbies, and setting hard cutoff hours made him a stronger engineer.",
+    "guestName": "Yonas Hailu",
+    "guestRole": "Mobile Engineer & Tech Storyteller",
+    "telegramHandle": "@yonas_notes",
+    "profileImage": "",
+    "socials": {
+      "telegram": "https://t.me/yonas_notes",
+      "github": "https://github.com",
+      "linkedin": "",
+      "website": ""
+    },
+    "intro": "Between coursework, side projects, and freelance deadlines, burnout hits campus developers quietly. Yonas reflects on habits outside of coding that keep his output sustainable across an entire semester.",
+    "qa": [
+      {
+        "id": "q1",
+        "question": "What habit outside of coding has had the biggest impact on your engineering work?",
+        "answer": "Taking an actual 40-minute walk around campus with zero podcasts or phone screens whenever I hit a wall on a bug. Nine times out of ten, the root cause clicks five minutes after I stop staring at the stack trace."
+      },
+      {
+        "id": "q2",
+        "question": "How do you balance Telegram content creation with university exams and work?",
+        "answer": "Batch writing on Saturday mornings and keeping posts honest and short. You do not owe the internet a daily essay—consistency over six months matters way more than burning out in week three."
+      }
+    ],
+    "takeaways": [
+      "Step away from the screen when stuck—fatigue disguises simple bugs as impossible ones.",
+      "Sustainable weekly consistency beats intense 2-week sprints followed by silence."
+    ],
+    "publishedAt": "2026-10-19",
+    "status": "draft",
+    "createdAt": "2026-10-19T09:00:00.000Z",
+    "updatedAt": "2026-12-04T22:31:02.609Z"
+  },
+  {
+    "id": "seed-week-04",
+    "slug": "kirubel-alemayehu-building-student-communities",
+    "weekNumber": 4,
+    "theme": "community-builders-corner",
+    "topic": "Putting Community First: Turning Passive Followers into Active Builders",
+    "excerpt": "Behind the GDG AASTU community-first mindset—why spotlighting creators matters more than broadcasting generic announcements.",
+    "guestName": "Kirubel Alemayehu",
+    "guestRole": "Community Organizer & GDG AASTU Lead",
+    "telegramHandle": "@kirubel_community",
+    "profileImage": "",
+    "socials": {
+      "telegram": "https://t.me/kirubel_community",
+      "github": "",
+      "linkedin": "https://linkedin.com",
+      "website": ""
+    },
+    "intro": "When Kirubel emphasized that this year’s GDG AASTU theme is community, it sparked the shift toward The Creator’s Corner. Here he shares practical lessons on building student spaces where people genuinely participate.",
+    "qa": [
+      {
+        "id": "q1",
+        "question": "What separates a real tech community from just an announcement channel?",
+        "answer": "Recognition and dialogue. If only organizers speak, you have a broadcast tower, not a community. The moment you hand the mic to students and local builders who are already helping peers, members see themselves in the story and start contributing too."
+      },
+      {
+        "id": "q2",
+        "question": "What advice would you give someone starting a campus club or Telegram tech circle from scratch?",
+        "answer": "Start small and keep your rhythm sacred. Ten engaged people showing up every single week will build more momentum than a 300-person hype event that vanishes for three months afterward."
+      }
+    ],
+    "takeaways": [
+      "Spotlight members doing real work—let the community become the author of the series.",
+      "Consistency and shared ownership outlast one-off hype events."
+    ],
+    "publishedAt": "2026-10-26",
+    "status": "draft",
+    "createdAt": "2026-10-26T09:00:00.000Z",
+    "updatedAt": "2026-12-03T19:05:13.438Z"
+  },
+  {
+    "id": "story-c85bf660-376a-4de5-8864-f0d62a1deb17",
+    "slug": "https-t-me-robi-makes-stuff",
+    "weekNumber": 1,
+    "theme": "things-i-wish-i-knew",
+    "topic": "Beyond Tutorials: Building Real Products, Solving Real Problems",
+    "excerpt": "From his first real world product to building across different technologies, Robi shares why user experience matters more than complexity, why projects teach more than tutorials, and how finding real problems can shape your journey as a developer.",
+    "guestName": "Robel mezemir ( Robi )",
+    "guestRole": "",
+    "telegramHandle": "@robi_makes_stuff",
+    "profileImage": "/uploads/1796423547379-c2bf9af1f291.jpg",
+    "socials": {
+      "telegram": "https://t.me/robi_makes_stuff",
+      "github": "",
+      "linkedin": "",
+      "website": "https://www.robi.work/"
+    },
+    "intro": "Robi is a developer and builder whose experience spans IoT, Telegram bots, SaaS, and DevOps. Having started building before the ChatGPT era, his journey has been shaped by hands-on projects, real-world challenges, and learning whatever technology gets the job done.\n\nOne of his first professional projects was a bulk messaging system for MultiChoice Ethiopia during his time at Elemental Makes. That experience introduced him to working in a team, CI/CD, and an important lesson that continues to influence how he builds: the best solution isn't necessarily the most complex one; it's the one that works best for the user.\n\nFrom choosing what to learn next to understanding system design and finding problems worth solving, Robi shares a practical perspective on growing as a developer and building things that matter.",
+    "qa": [
+      {
+        "id": "q-1",
+        "question": "1. You've been building since before ChatGPT. What do you wish you had known when you started?",
+        "answer": "Wish i knew chatgpt was coming 😂"
+      },
+      {
+        "id": "q-1796423788214",
+        "question": "2. What's the first thing you built that anyone actually used, and what did it teach you?",
+        "answer": "first real product i worked on was a bulk messaging system for multichoice ethiopia back at my time with elementalmakes.com.\nhttps://elementalmakes.com  \n\ni think the biggest takeaway i had from it was that the complexity of your solution doesnt matter as much as the user's experience because i spent a solid couple of days making an auto save feature with websockets and all the bells and whistles only to just use a save button with an \"are you sure you want to leave\" modal instead.\n\nit also taught me how to do CI/CD , how to work in a team and all the little things that you learn on your first real job."
+      },
+      {
+        "id": "q-1796423866454",
+        "question": "3. You've worked across IoT, Telegram bots, SaaS, and DevOps. How do you choose what to learn next?",
+        "answer": "they are all tools that help me to do what i want to do which is just solve problems. so whichever tech helps get the thing done becomes the next thing to learn."
+      },
+      {
+        "id": "q-1796423894158",
+        "question": "4. What would you do differently if you started again today?",
+        "answer": "I would spend more time learning system design and work on a lot more projects rather than get stuck in tutorials. \n\nyou learn miles more from doing a project than you would on a tutorial"
+      },
+      {
+        "id": "q-1796423897936",
+        "question": "5. What's one piece of advice for a student who wants to ship something real this year?",
+        "answer": "Capture a real demand, find a real problem \n\nhttps://www.youtube.com/watch?v=8uYXm4fxLF8 is my fav video on this. \n\nif you find a real problem that also affects you or people close to you, youll have a lot of fun building it. and by extension a lot of fun learning and youll stick with it longer."
+      }
+    ],
+    "takeaways": [
+      "User experience over complexity: A simple, reliable solution can be better than an elaborate technical implementation. Always consider what makes the experience easier for the user.",
+      "Learn technology with purpose: Don't chase every new technology. Learn the tools that help you solve the problems you're interested in.",
+      "Build more, watch less: Projects teach you things tutorials often cannot, especially when it comes to handling real challenges.",
+      "Understand system design: Spend time learning how systems fit together instead of focusing only on writing code.",
+      "Start with real demand: Find a genuine problem that affects you or people around you. It makes building more meaningful and learning easier to sustain.",
+      "Learn from real-world experience: Your first professional projects can teach you teamwork, CI/CD, collaboration, and the practical realities of software development.",
+      "Focus on solving problems: Technologies are tools, not the destination. The goal is to build something useful.",
+      "Stay adaptable: The developer journey is constantly changing. Being willing to learn and adapt is more valuable than sticking to one technology."
+    ],
+    "publishedAt": "2026-12-07",
+    "status": "published",
+    "createdAt": "2026-12-04T23:10:25.777Z",
+    "updatedAt": "2026-12-04T23:10:25.777Z"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "gdg-aastu-creators-corner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GDG AASTU | The Creator's Corner — Weekly Community Voices archive and admin publishing platform",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,green \"node --watch server/index.js\" \"node scripts/build.mjs --watch\"",
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "multer": "^2.0.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.1.2",
+    "esbuild": "^0.25.12",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3"
+  }
+}
